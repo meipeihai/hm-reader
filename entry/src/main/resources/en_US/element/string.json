@@ -1,0 +1,100 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Offline reader module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyOS offline reader"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "harmony-reader"
+    },
+    {
+      "name": "tab_page",
+      "value": "Page"
+    },
+    {
+      "name": "tab_background",
+      "value": "Background"
+    },
+    {
+      "name": "tab_text",
+      "value": "Text"
+    },
+    {
+      "name": "tab_paragraph",
+      "value": "Paragraph"
+    },
+    {
+      "name": "tab_turn",
+      "value": "Turn"
+    },
+    {
+      "name": "tab_diag",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "action_save",
+      "value": "Save"
+    },
+    {
+      "name": "action_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "action_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "action_sync",
+      "value": "Sync now"
+    },
+    {
+      "name": "action_reset",
+      "value": "Reset"
+    },
+    {
+      "name": "action_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "action_use",
+      "value": "Apply preset"
+    },
+    {
+      "name": "label_prev_chapter",
+      "value": "Previous"
+    },
+    {
+      "name": "label_next_chapter",
+      "value": "Next"
+    },
+    {
+      "name": "label_progress",
+      "value": "Progress"
+    },
+    {
+      "name": "label_note",
+      "value": "Note"
+    },
+    {
+      "name": "status_offline",
+      "value": "Off"
+    },
+    {
+      "name": "status_syncing",
+      "value": "Syncing…"
+    },
+    {
+      "name": "permission_folder_reason",
+      "value": "Remember the book folder you chose for local folder import"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "Only when you enable optional cloud sync to your own WebDAV server"
+    }
+  ]
+}

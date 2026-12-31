@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "fileBudget": {
+    "default": 400,
+    "scope": [
+      "entry/src/main/ets/core/theme",
+      "entry/src/main/ets/core/widgets",
+      "entry/src/main/ets/features",
+      "entry/src/main/ets/pages",
+      "entry/src/main/resources/rawfile"
+    ],
+    "overrides": {
+      "entry/src/main/ets/core/theme/AppearanceStore.ets": {
+        "lines": 517,
+        "reason": "Shared appearance store; switchable app themes and interface font scale; split defaults/serialization when next touched."
+      },
+      "entry/src/main/ets/features/reader/ReaderPage.ets": {
+        "lines": 396,
+        "reason": "Reader chrome split into ReaderChromeParts.ets and scrolling content into ReaderScrollContent.ets; keep shrinking toward the 400-line default."
+      }
+    }
+  },
+  "functionBudget": {
+    "max": 50,
+    "scope": [
+      "entry/src/main/ets/core/backup",
+      "entry/src/main/ets/core/reading",
+      "entry/src/main/ets/core/legal"
+    ]
+  },
+  "networkEntrances": [],
+  "runtimeEntrances": [],
+  "executeEntrances": []
+}

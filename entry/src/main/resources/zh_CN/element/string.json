@@ -1,0 +1,100 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "harmony-reader 鸿蒙原生阅读模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "harmony-reader 鸿蒙版"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "harmony-reader"
+    },
+    {
+      "name": "tab_page",
+      "value": "页面"
+    },
+    {
+      "name": "tab_background",
+      "value": "背景"
+    },
+    {
+      "name": "tab_text",
+      "value": "文字"
+    },
+    {
+      "name": "tab_paragraph",
+      "value": "段落"
+    },
+    {
+      "name": "tab_turn",
+      "value": "翻页"
+    },
+    {
+      "name": "tab_diag",
+      "value": "诊断"
+    },
+    {
+      "name": "action_save",
+      "value": "保存"
+    },
+    {
+      "name": "action_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "action_apply",
+      "value": "应用"
+    },
+    {
+      "name": "action_sync",
+      "value": "立即同步"
+    },
+    {
+      "name": "action_reset",
+      "value": "恢复默认"
+    },
+    {
+      "name": "action_delete",
+      "value": "删除"
+    },
+    {
+      "name": "action_use",
+      "value": "套用"
+    },
+    {
+      "name": "label_prev_chapter",
+      "value": "上一章"
+    },
+    {
+      "name": "label_next_chapter",
+      "value": "下一章"
+    },
+    {
+      "name": "label_progress",
+      "value": "整体进度"
+    },
+    {
+      "name": "label_note",
+      "value": "记笔记"
+    },
+    {
+      "name": "status_offline",
+      "value": "未开启"
+    },
+    {
+      "name": "status_syncing",
+      "value": "正在同步…"
+    },
+    {
+      "name": "permission_folder_reason",
+      "value": "仅用于记住你选择的书籍文件夹，便于扫描导入本地书籍"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "仅在你主动开启可选云同步时访问网络，同步到自己的 WebDAV 服务器"
+    }
+  ]
+}

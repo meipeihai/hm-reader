@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "2026-12-29.8",
+  "locale": "zh-CN",
+  "contact": "https://github.com/miloquinn/origo-x-harmonyos/issues",
+  "provider": "harmony-reader 个人自用修改版（基于元知 Origo X 鸿蒙开源版）",
+  "sourceBundleVersion": "2026-12-29.1",
+  "documents": [
+    {
+      "id": "terms",
+      "locale": "zh-CN",
+      "title": "使用协议",
+      "summary": "适用于harmony-reader 个人自用修改版（基于元知 Origo X 鸿蒙开源版二次开发）的基本使用与开源许可规则。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "统一为个人自用修改版说明，明确上游代码来源与 AGPL-3.0-only 许可。",
+        "补充自定义背景、应用形象与内置开源字体的说明。",
+        "0.6.0：补充阅读页自定义背景与透明度、液态玻璃透明度说明，并同步版本号。",
+        "0.6.1：更换默认桌面图标并同步版本号。",
+        "0.7.0：新增默认主题配色、欢迎使用过渡动画、真卷页翻页与阅读边距统一模型，并同步版本号。",
+        "0.7.1：修复仿真翻页叠层与翻页后空白、进入书籍默认纯净阅读，并新增应用主题配色。",
+        "0.7.2：修复文件夹导入保存失败，补充文件夹访问持久化权限并保留选择器返回的原始 URI。",
+        "0.7.3：应用主题扩充至 14 套并完整展示，修复深浅色切换与主题预览；修复点击翻页无卷页动画及翻页结束左侧阴影残留；修复文件夹读取与设备能力回退。"
+      ],
+      "canonicalUrl": "https://github.com/miloquinn/origo-x-harmonyos",
+      "requiresAcceptance": true,
+      "sections": [
+        {
+          "id": "oss-scope",
+          "title": "鸿蒙开源版适用范围",
+          "paragraphs": [
+            "本文件适用于harmony-reader 个人自用修改版（基于元知 Origo X 鸿蒙开源版二次开发）纯单机离线版（0.7.3），更新及生效日期为 2026 年 12 月 29 日。本应用依 GNU Affero General Public License v3.0（AGPL-3.0-only）开源，上游源码仓库：https://github.com/miloquinn/origo-x-harmonyos。",
+            "本版本专注于纯粹的本地阅读体验：支持本地 TXT / EPUB / PDF 阅读与排版、四套可自由切换的应用主题、可自定义的应用与阅读页背景图片及透明度、液态玻璃透明度、自定义应用名称与图标、书架与分组管理、书签与划线笔记、本机阅读统计与每日目标、系统离线朗读、内置与本地导入字体、隐私书架 PIN 锁，以及可选口令加密的本机 ZIP 备份与 Markdown/JSON 导出。",
+            "本版本不包含在线书源、在线发现、账号登录、任何私有后端服务或在线字体下载；默认离线运行、不主动发起任何网络请求，仅在用户主动开启可选 WebDAV 云同步时才使用网络权限并连接用户自填地址，不包含任何私有 API 地址、签名证书或密钥。"
+          ],
+          "links": [
+            {
+              "label": "GitHub 开源仓库",
+              "href": "https://github.com/miloquinn/origo-x-harmonyos"
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "title": "书籍、笔记与用户配置",
+          "paragraphs": [
+            "你导入的书籍、笔记、划线、封面、字体、备份和其他内容仍由相应权利人享有权利。你应确认自己有权获得、保存、处理和阅读这些内容，并对本机导入的内容负责。",
+            "本地阅读内容仅保存在设备私有目录。应用不发起任何网络请求；备份与导出只写入你通过系统文件选择器指定的位置。"
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "title": "合理使用与开源授权",
+          "paragraphs": [
+            "本应用是通用阅读工具，不预装、不推荐、不托管或销售任何第三方书籍内容。你不得利用本软件从事违法活动或侵犯他人知识产权。",
+            "本软件源代码遵循 GNU Affero General Public License v3.0 (AGPL-3.0-only) 许可条款；本机导入的第三方字体遵循其各自开源许可证。"
+          ],
+          "links": [
+            {
+              "label": "提交问题或建议 (GitHub Issues)",
+              "href": "https://github.com/miloquinn/origo-x-harmonyos/issues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "locale": "zh-CN",
+      "title": "免责声明与开源说明",
+      "summary": "个人自用修改版声明、上游开源项目与 AGPL-3.0 条例、字体许可、商标与用词声明。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "新增：明确个人自用修改版性质、非官方关系与无担保声明。",
+        "新增：列明上游项目、许可证与 AGPL-3.0 主要义务。",
+        "新增：内置字体许可、商标归属与禁用词声明。"
+      ],
+      "requiresAcceptance": false,
+      "sections": [
+        {
+          "id": "personal",
+          "title": "个人自用修改版声明",
+          "paragraphs": [
+            "本应用「harmony-reader」（应用标识 com.duskglow.reader）是基于开源项目「元知（Origo X）鸿蒙原生开源版」二次修改的个人自用版本，非官方发行版，与上游作者、维护者及任何官方渠道均无隶属、合作、赞助或授权关系。",
+            "本应用仅用于个人学习、研究与自用，不以任何形式收费、推广或商业分发。若你将本应用分享给他人，请同时保留本声明、许可证文本与完整对应源代码。",
+            "本应用按“现状”（AS IS）提供，不附带任何明示或默示担保，包括但不限于适销性、特定用途适用性、所有权与不侵权担保。因使用或无法使用本应用造成的任何直接、间接、附带或后果性损失，由使用者自行承担。",
+            "你导入的电子书、字体、图片等内容的权利归原权利人所有，请确保你拥有合法获取、保存与阅读这些内容的权利；本应用不提供、不分发任何书籍或内容服务。",
+            "本应用默认离线运行，无需登录；不收集任何个人数据，书籍、设置与自定义图片仅保存在本机应用私有目录且不随云同步上传；仅当你显式开启可选 WebDAV 云同步时，才会向你自己填写的地址上传端到端加密后的进度、书签与笔记。仅当你主动开启加密云同步时，才会申请网络权限并将端到端加密后的进度、书签、笔记与排版同步到你自填的 WebDAV 地址。"
+          ]
+        },
+        {
+          "id": "upstream",
+          "title": "上游开源软件与许可证",
+          "paragraphs": [
+            "上游项目：元知（Origo X）鸿蒙原生阅读器开源版；作者/维护者：miloquinn；仓库地址：https://github.com/miloquinn/origo-x-harmonyos；许可证：GNU Affero General Public License v3.0（AGPL-3.0-only）。",
+            "本修改版的主要修改：移除书源与在线书城等联网内容能力，联网范围收敛为默认关闭、用户显式开启的可选 WebDAV 加密云同步（书籍原文不上传），默认离线运行；重构应用界面与阅读设置面板；新增多套纸墨/霓虹应用主题、自定义主题背景图片与透明度、自定义应用名称与图标、内置开源字体、解析缓存与排版优化等。修改部分同样以 AGPL-3.0-only 发布，修改说明即本节。",
+            "AGPL-3.0 的主要义务：一、保留上游版权声明、许可证文本与免责声明；二、分发二进制时提供完整的对应源代码（含修改）；三、在修改文件中显著标注已作修改；四、整体衍生作品须继续以 AGPL-3.0 授权，不得附加额外限制；五、若通过计算机网络向公众提供本软件，须向用户提供对应源代码（本应用离线运行，不含该场景）。",
+            "许可证全文见随附的 LICENSE 文件；如本说明与上游仓库的许可声明不一致，以上游仓库的许可文本为准。"
+          ],
+          "links": [
+            {
+              "label": "访问上游 GitHub 开源仓库",
+              "href": "https://github.com/miloquinn/origo-x-harmonyos"
+            }
+          ]
+        },
+        {
+          "id": "fonts",
+          "title": "内置开源字体许可",
+          "paragraphs": [
+            "霞鹜文楷 Lite（LXGW WenKai Lite）：SIL Open Font License 1.1，版权归 LXGW WenKai Project Authors 所有。",
+            "思源宋体（Noto Serif SC）：SIL Open Font License 1.1，版权归 Google Inc. 及原字体作者所有。",
+            "上述字体仅作为应用内置排版资源随附，不单独售卖；许可文本见“开源许可与字体声明”文档。"
+          ]
+        },
+        {
+          "id": "trademarks",
+          "title": "商标、名称与用词声明",
+          "paragraphs": [
+            "上游名称「元知」「Origo X」及仓库标识仅用于如实说明代码来源与表达致谢，不表示上游作者对本修改版的认可、赞助或背书；相关名称与标识的权利归其各自权利人所有。本应用不使用上游官方图标、商标或品牌视觉作为自身标识。",
+            "本应用不包含、不显示任何第三方阅读应用的名称、标识或宣传语，不包含任何官方账号、私有服务地址、签名凭据、书源、广告、付费或社交模块。",
+            "应用内出现的系统、平台与字体名称（HarmonyOS、OpenHarmony、Noto Serif SC、霞鹜文楷等）仅用于事实性说明，相关权利归各自所有者。",
+            "用户自定义的应用名称与图标仅保存在本机，由用户自行确保不侵犯他人权利；自定义内容不代表本应用或上游项目的立场。",
+            "为兼容旧版本数据，代码内部的部分本地偏好键名与备份格式标识保留了历史前缀，它们仅用于本机数据读写与备份校验，不面向用户展示，也不代表与上游存在官方关联；所有面向用户的名称、图标与界面文案均为本应用自有或已获许可的内容。"
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "使用风险与责任限制",
+          "paragraphs": [
+            "本应用由个人维护，可能存在缺陷、兼容性问题或数据丢失风险。请自行使用内置的导出与备份功能备份书库、笔记和设置；卸载应用、清除应用数据或设备损坏可能导致本机数据丢失，本应用不提供云端恢复。",
+            "本应用不保证与所有书籍文件、字体文件、图片格式或 HarmonyOS 版本完全兼容。因第三方字体、图片或书籍内容引发的权利纠纷，与本应用及上游作者无关。",
+            "在适用法律允许的最大范围内，本应用的作者与贡献者不对因使用或无法使用本软件产生的任何损失承担责任。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "locale": "zh-CN",
+      "title": "隐私政策",
+      "summary": "默认离线：无追踪、无广告、无在线书源；数据只保存在本机，可选加密云同步需手动开启。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "默认离线：移除在线书源、账号与在线字体下载；可选加密 WebDAV 云同步需手动开启。"
+      ],
+      "requiresAcceptance": true,
+      "sections": [
+        {
+          "id": "consent",
+          "title": "同意、拒绝与撤回",
+          "paragraphs": [
+            "首次启动及重要条款更新后，应用先展示离线协议页面。在你明确点击“同意并继续”之前，不初始化业务存储、不读取本机书籍文件。拒绝可退出应用；查看内置协议始终不需要联网。",
+            "同意记录只保存在本机，包含协议版本、正文校验值、同意时间和语言。你可以在“我的 → 协议与隐私”撤回同意，撤回后返回协议页，本地书库保留。"
+          ]
+        },
+        {
+          "id": "local",
+          "title": "本机存储内容",
+          "paragraphs": [
+            "导入的 TXT / EPUB / PDF 文件、书籍元数据、封面、阅读进度、书签、笔记、阅读统计、本机导入的字体文件与外观偏好均保存在本机应用私有目录或系统偏好存储中，不会离开设备。",
+            "若开启隐私书架，本机仅保存 4–8 位 PIN 的 SHA-256 摘要，不保存明文 PIN。ZIP 备份和阅读数据导出仅写入你通过系统文件选择器指定的位置；备份可使用你设置的口令以 AES-256-GCM 加密，口令不会保存在本机。"
+          ]
+        },
+        {
+          "id": "network",
+          "title": "主动触发的联网行为",
+          "paragraphs": [
+            "本应用没有广告 SDK、没有行为埋点或遥测统计、没有私有后端服务器连接；默认离线运行，只有主动开启可选云同步时才会发起网络请求。"
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "数据控制与联系渠道",
+          "paragraphs": [
+            "你可在应用内随时删除单本书籍、清除缓存、导出备份或撤回协议同意。本应用为个人自用修改版，不提供官方客服或售后支持；源码、安全或授权相关疑问请通过上游仓库 GitHub Issues 反馈，提交公开 Issue 时请勿附带个人隐私或备份口令。"
+          ],
+          "links": [
+            {
+              "label": "GitHub Issues",
+              "href": "https://github.com/miloquinn/origo-x-harmonyos/issues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacyChoices",
+      "locale": "zh-CN",
+      "title": "隐私声明与用户选择",
+      "summary": "管理本机内容、隐私书架与备份副本。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "更新纯本地控制与隐私书架说明。"
+      ],
+      "requiresAcceptance": false,
+      "sections": [
+        {
+          "id": "local",
+          "title": "导出、删除与离线使用",
+          "paragraphs": [
+            "你可在书籍详情中导出原文件或移除书籍；在“数据与备份”导出完整 ZIP 备份或 Markdown / JSON 笔记数据，备份可设置口令加密。",
+            "在“我的 → 隐私书架”可设置 4–8 位离线 PIN 锁，启动时需要解锁，忘记 PIN 时可通过清除应用数据重置（会同时清除本机书库）。",
+            "应用默认即为完全离线状态，无需任何开关；使用系统字体或本机导入字体即可使用全部阅读功能，可选云同步不会自动开启。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "third-party-services",
+      "locale": "zh-CN",
+      "title": "系统能力与外部服务说明",
+      "summary": "列明离线版使用的系统能力与内置开源资源。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "移除云同步、账号、书源、WebDAV 与在线字体下载说明，仅保留本机系统能力。"
+      ],
+      "requiresAcceptance": false,
+      "sections": [
+        {
+          "id": "system-kits",
+          "title": "HarmonyOS 系统能力",
+          "paragraphs": [
+            "应用仅使用设备本地系统能力：PDFKit（本地 PDF 阅读）、CoreSpeechKit（仅在你点击朗读时于本机离线朗读文本）与系统密码学能力（PIN 摘要与备份加密）。不嵌入任何第三方商业统计或广告 SDK；默认离线，仅在主动开启可选云同步时申请网络权限。"
+          ]
+        },
+        {
+          "id": "fonts",
+          "title": "开源字体致谢",
+          "paragraphs": [
+            "应用内置霞鹜文楷 Lite（LXGW WenKai Lite）与思源宋体（Noto Serif SC）两款 SIL OFL 1.1 开源字体，同时使用设备内置的 HarmonyOS Sans 系统字体，并支持在本机导入 TTF / OTF 字体文件。应用不联网下载字体；下方许可证文本用于致谢开源字体项目。"
+          ],
+          "links": []
+        },
+        {
+          "id": "local-only",
+          "title": "纯单机使用边界",
+          "paragraphs": [
+            "字体、书籍与备份文件均由你通过系统选择器在本机导入或导出，不存在第三方内容服务、在线书源、个人网盘备份或中转服务器。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "locale": "zh-CN",
+      "title": "开源许可与字体声明",
+      "summary": "查看项目自身的 GNU AGPLv3 开源声明与可选字体许可证。",
+      "revision": "2026-12-29.8",
+      "consentVersion": "2026-12-29.8",
+      "effectiveDate": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "changeSummary": [
+        "补充上游 AGPL-3.0 来源与修改说明。",
+        "新增内置字体霞鹜文楷 Lite 的 SIL OFL 1.1 许可文本。"
+      ],
+      "requiresAcceptance": false,
+      "sections": [
+        {
+          "id": "scope",
+          "title": "项目开源许可与系统字体",
+          "paragraphs": [
+            "harmony-reader 个人自用修改版（基于元知 Origo X 鸿蒙原生开源版二次开发）遵循 GNU Affero General Public License v3.0 (AGPL-3.0-only) 全部开源。上游项目：https://github.com/miloquinn/origo-x-harmonyos；修改说明与完整免责声明见“免责声明与开源说明”。",
+            "本修改版与上游作者及官方渠道无隶属、合作或授权关系，仅依据 AGPL-3.0 使用并修改上游源代码，修改部分同样以 AGPL-3.0-only 发布。",
+            "内置字体：霞鹜文楷 Lite（LXGW WenKai Lite）与思源宋体（Noto Serif SC），均采用 SIL Open Font License 1.1；HarmonyOS Sans 使用设备内置字体，不在安装包中分发。许可文本用于致谢开源字体项目，应用不联网下载字体。"
+          ],
+          "links": [
+            {
+              "label": "访问上游 GitHub 开源仓库",
+              "href": "https://github.com/miloquinn/origo-x-harmonyos"
+            }
+          ]
+        },
+        {
+          "id": "font-0",
+          "title": "NotoSerifSC-OFL.txt",
+          "paragraphs": [
+            "Copyright 2012 Google Inc. All Rights Reserved.\n\nThis Font Software is licensed under the SIL Open Font License,\nVersion 1.1.\n\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font\ncreation efforts of academic and linguistic communities, and to\nprovide a free and open framework in which fonts may be shared and\nimproved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply to\nany document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software\ncomponents as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to,\ndeleting, or substituting -- in part or in whole -- any of the\ncomponents of the Original Version, by changing formats or by porting\nthe Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed,\nmodify, redistribute, and sell modified and unmodified copies of the\nFont Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in\nOriginal or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the\ncorresponding Copyright Holder. This restriction only applies to the\nprimary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created using\nthe Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ],
+          "links": []
+        },
+        {
+          "id": "font-1",
+          "title": "SourceHanSans-OFL.txt",
+          "paragraphs": [
+            "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font\nName 'Source'. Source is a trademark of Adobe in the United States\nand/or other countries.\n\nThis Font Software is licensed under the SIL Open Font License,\nVersion 1.1.\n\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font\ncreation efforts of academic and linguistic communities, and to\nprovide a free and open framework in which fonts may be shared and\nimproved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply to\nany document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software\ncomponents as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to,\ndeleting, or substituting -- in part or in whole -- any of the\ncomponents of the Original Version, by changing formats or by porting\nthe Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed,\nmodify, redistribute, and sell modified and unmodified copies of the\nFont Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in\nOriginal or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the\ncorresponding Copyright Holder. This restriction only applies to the\nprimary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created using\nthe Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ],
+          "links": []
+        },
+        {
+          "id": "font-2",
+          "title": "InstrumentSans-OFL.txt",
+          "paragraphs": [
+            "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ],
+          "links": []
+        },
+        {
+          "id": "font-3",
+          "title": "Newsreader-OFL.txt",
+          "paragraphs": [
+            "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ],
+          "links": []
+        },
+        {
+          "id": "font-4",
+          "title": "JetBrainsMono-OFL.txt",
+          "paragraphs": [
+            "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://openfontlicense.org\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ],
+          "links": []
+        },
+        {
+          "id": "font-5",
+          "title": "LXGWWenKaiLite-OFL.txt",
+          "paragraphs": [
+            "Copyright 2021 The LXGW WenKai Project Authors (https://github.com/lxgw/LxgwWenKai).\n\nThis Font Software is licensed under the SIL Open Font License,\nVersion 1.1.\n\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font\ncreation efforts of academic and linguistic communities, and to\nprovide a free and open framework in which fonts may be shared and\nimproved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply to\nany document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software\ncomponents as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to,\ndeleting, or substituting -- in part or in whole -- any of the\ncomponents of the Original Version, by changing formats or by porting\nthe Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed,\nmodify, redistribute, and sell modified and unmodified copies of the\nFont Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in\nOriginal or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the\ncorresponding Copyright Holder. This restriction only applies to the\nprimary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created using\nthe Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+          ]
+        }
+      ]
+    }
+  ]
+}

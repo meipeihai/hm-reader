@@ -1,0 +1,30 @@
+{
+  "color": [
+    { "name": "app_bg", "value": "#0A0B1B" },
+    { "name": "app_surface", "value": "#141730" },
+    { "name": "app_surface_alt", "value": "#1E2246" },
+    { "name": "app_accent", "value": "#C084FC" },
+    { "name": "app_text_primary", "value": "#F3F0FF" },
+    { "name": "app_text_secondary", "value": "#B5AED6" },
+    { "name": "app_text_tertiary", "value": "#8C86B2" },
+    { "name": "app_hairline", "value": "#2A2C52" },
+    { "name": "accent_soft", "value": "#2AC084FC" },
+    { "name": "glass_tint", "value": "#99121630" },
+    { "name": "card_border", "value": "#3D7C4DFF" },
+    { "name": "card_shadow", "value": "#4D000000" },
+    { "name": "segment_track", "value": "#262A50" },
+    { "name": "tint_green", "value": "#4ADE80" },
+    { "name": "tint_green_soft", "value": "#204ADE80" },
+    { "name": "tint_amber", "value": "#FBBF24" },
+    { "name": "tint_amber_soft", "value": "#20FBBF24" },
+    { "name": "tint_purple", "value": "#C084FC" },
+    { "name": "tint_purple_soft", "value": "#2AC084FC" },
+    { "name": "tint_neutral_soft", "value": "#1C7C4DFF" },
+    { "name": "tint_warning_soft", "value": "#26FB7185" },
+    { "name": "heatmap_0", "value": "#1E2242" },
+    { "name": "heatmap_1", "value": "#37296B" },
+    { "name": "heatmap_2", "value": "#6D3CC7" },
+    { "name": "heatmap_3", "value": "#B14AE8" },
+    { "name": "heatmap_4", "value": "#F472B6" }
+  ]
+}
